@@ -1,23 +1,20 @@
 {
-  "name": "trueberryless",
-  "homepage": "https://github.com/trueberryless/trueberryless",
+  "name": "clemens.steinanet.at",
+  "homepage": "https://clemens.steinanet.at/",
   "bugs": {
-    "url": "https://github.com/trueberryless/trueberryless/issues"
+    "url": "https://github.com/trueberryless/clemens.steinanet.at/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/trueberryless/trueberryless.git"
+    "url": "https://github.com/trueberryless/clemens.steinanet.at.git"
   },
   "license": "MIT",
   "author": "trueberryless <trueberryless@gmail.com> (https://felixs.dev)",
-  "engines": {
-    "node": ">=24"
-  },
   "scripts": {
-    "dev": "astro dev",
+    "astro": "astro",
     "build": "astro build",
-    "preview": "astro preview",
-    "astro": "astro"
+    "dev": "astro dev",
+    "preview": "astro preview"
   },
   "dependencies": {
     "@astrojs/netlify": "^8.2.15",
@@ -30,9 +27,12 @@
     "react-dom": "^19.1.1"
   },
   "devDependencies": {
-    "@trivago/prettier-plugin-sort-imports": "5.2.2",
-    "prettier": "3.5.3",
-    "prettier-plugin-astro": "0.14.1"
+    "@trivago/prettier-plugin-sort-imports": "7.0.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2"
   },
-  "packageManager": "pnpm@12.6.0"
+  "packageManager": "pnpm@12.6.0",
+  "engines": {
+    "node": ">=24"
+  }
 }
