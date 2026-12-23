@@ -5,6 +5,6 @@
 
 ## License
 
-Licensed under the MIT license, Copyright © Clemens Schlipfinger.
+Licensed under the MIT license, Copyright © trueberryless.
 
-See [LICENSE](/LICENSE) for more information.
+See [LICENSE](https://github.com/trueberryless/clemens.steinanet.at/blob/main/LICENSE) for more information.

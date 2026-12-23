@@ -27,29 +27,27 @@ const projects = [
   <div class="content">
     <h2 class="section-title">I'm interested in ...</h2>
     <div class="projects">
-      {
-        projects.map((project) => (
-          <a
-            href={project.url}
-            class="project-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={`--project-color: ${project.color}`}
-          >
-            <span class="project-icon">◈</span>
-            <span class="project-name">{project.name}</span>
-            <svg class="project-arrow" viewBox="0 0 24 24" fill="none">
-              <path
-                d="M7 17L17 7M17 7H7M17 7V17"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </a>
-        ))
-      }
+      {projects.map((project) => (
+        <a
+          href={project.url}
+          class="project-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={`--project-color: ${project.color}`}
+        >
+          <span class="project-icon">◈</span>
+          <span class="project-name">{project.name}</span>
+          <svg class="project-arrow" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M7 17L17 7M17 7H7M17 7V17"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+      ))}
     </div>
   </div>
 </section>
