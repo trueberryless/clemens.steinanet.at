@@ -12,29 +12,27 @@ const webrings = [
   <div class="content">
     <h2 class="section-title">Webrings</h2>
     <div class="rings">
-      {
-        webrings.map((ring) => (
-          <a
-            href={ring.url}
-            class="ring-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={`--ring-color: ${ring.color}`}
-          >
-            <span class="ring-icon">◈</span>
-            <span class="ring-name">{ring.name}</span>
-            <svg class="ring-arrow" viewBox="0 0 24 24" fill="none">
-              <path
-                d="M7 17L17 7M17 7H7M17 7V17"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              />
-            </svg>
-          </a>
-        ))
-      }
+      {webrings.map((ring) => (
+        <a
+          href={ring.url}
+          class="ring-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={`--ring-color: ${ring.color}`}
+        >
+          <span class="ring-icon">◈</span>
+          <span class="ring-name">{ring.name}</span>
+          <svg class="ring-arrow" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M7 17L17 7M17 7H7M17 7V17"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </a>
+      ))}
     </div>
   </div>
 </section>

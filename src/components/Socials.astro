@@ -18,20 +18,18 @@ const socials = [
 <section class="socials">
   <div class="content">
     <div class="social-links">
-      {
-        socials.map((social) => (
-          <a
-            href={social.url}
-            class="social-link"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={`--social-color: ${social.color}`}
-            aria-label={social.name}
-          >
-            <span class="social-icon" set:html={social.icon} />
-          </a>
-        ))
-      }
+      {socials.map((social) => (
+        <a
+          href={social.url}
+          class="social-link"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={`--social-color: ${social.color}`}
+          aria-label={social.name}
+        >
+          <span class="social-icon" set:html={social.icon} />
+        </a>
+      ))}
     </div>
   </div>
 </section>
