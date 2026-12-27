@@ -1,5 +1,7 @@
 {
   "name": "clemens.steinanet.at",
+  "private": true,
+  "description": "Personal website of Clemens Schlipfinger",
   "homepage": "https://clemens.steinanet.at/",
   "bugs": {
     "url": "https://github.com/trueberryless/clemens.steinanet.at/issues"
