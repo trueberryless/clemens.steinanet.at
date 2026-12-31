@@ -8,12 +8,13 @@ import Webring from "../components/Webring.astro";
 import Layout from "../layouts/Layout.astro";
 
 const variables = {
+  description: "Personal website of Clemens Schlipfinger",
   name: "Clemens Schlipfinger",
   subtitles: "I use Arch btw",
 };
 ---
 
-<Layout title={variables.name}>
+<Layout title={variables.name} description={variables.description}>
   <main>
     <Intro name={variables.name} subtitle={variables.subtitles} />
     <WaveDivider color="rosewater" speed={100} size={0.8} direction="left" />
